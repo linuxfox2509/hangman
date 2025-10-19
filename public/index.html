@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Multiplayer Hangman</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Multiplayer Hangman</h1>
+  <p>Deine Spieler-ID: <span id="playerId">...</span></p>
+
+  <button id="createLobby">Lobby erstellen</button>
+  <input id="lobbyInput" placeholder="Lobby-ID">
+  <button id="joinLobby">Beitreten</button>
+
+  <div id="setupArea" class="hidden">
+    <h2>Wort festlegen (Host)</h2>
+    <input id="wordInput" placeholder="Geheimes Wort">
+    <button id="setWord">Starten</button>
+  </div>
+
+  <div id="game" class="hidden">
+    <h2>Lobby: <span id="lobbyId"></span></h2>
+    <div id="wordArea"></div>
+    <div>Versuche: <span id="attempts"></span></div>
+    <input id="letter" maxlength="1" placeholder="Buchstabe">
+    <button id="guess">Raten</button>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="client.js"></script>
+</body>
+</html>

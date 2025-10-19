@@ -1,0 +1,26 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+  background: #f3f3f3;
+  margin: 30px;
+}
+
+button {
+  margin: 5px;
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
+
+#wordArea {
+  font-size: 32px;
+  letter-spacing: 8px;
+  margin: 20px 0;
+}
